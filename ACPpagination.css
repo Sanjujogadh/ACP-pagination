@@ -1,0 +1,64 @@
+body{
+    background-image:linear-gradient(to top right, yellow, pink, lavenderblush, darkorchid, cornflowerblue);
+    text-align: center;
+    height: 1500px;
+    font-family:'Times New Roman', Times, serif;
+        }
+
+.heading{
+    text-shadow: 2px 2px 5px rgb(53, 52, 52);
+}
+
+a{
+    color:cornflowerblue;
+    text-decoration: underline;
+}
+
+a:hover{
+    color:darkorchid;
+}
+
+ul > li{
+    font-style: italic;
+}
+
+h1+p{
+    border:solid deeppink;
+    box-shadow:5px 5px 15px rgb(244, 95, 174);
+}
+
+ul li:hover{
+    color:rgb(255, 20, 147);
+}
+
+ul li:nth-child(4){
+    font-style: normal;
+}
+
+h1+p::first-letter{
+    font-size:200%;
+}
+
+p:not(:first-of-type){
+    border:solid deeppink;
+}
+
+h1+p::before{
+    content:"✨🌄"
+}
+
+.container{
+    text-align:center;
+}
+
+h1, h2, p {
+  color: #000000;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+p {
+  font-weight: 500; /* medium boldness */
+}
